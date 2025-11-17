@@ -1,0 +1,74 @@
+/* Estilos base */
+:root{
+  --header-height:80px;
+  --bg:#87ceeb;
+  --road:#555;
+  --lane-line:#ccc;
+}
+html,body{
+  height:100%;
+  margin:0;
+  font-family: 'Baloo 2', 'Fredoka One', system-ui, sans-serif;
+  background:var(--bg);
+}
+.site-header{
+  height:var(--header-height);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:linear-gradient(90deg,#ffd6a5,#fdffb6,#caffbf,#9bf6ff,#a0c4ff);
+  box-shadow:0 2px 6px rgba(0,0,0,0.15);
+}
+#gameTitle{
+  font-family: 'Fredoka One', 'Baloo 2', sans-serif;
+  font-size:44px;
+  line-height:1;
+  margin:0;
+  color:#064e3b;
+  letter-spacing:1px;
+  display:flex;
+  gap:8px;
+  align-items:center;
+}
+#gameTitle span{
+  color:#ff006e;
+  transform:skewX(-8deg);
+}
+.game-area{
+  height:calc(100% - var(--header-height));
+  position:relative;
+}
+canvas#gameCanvas{
+  width:100%;
+  height:100%;
+  display:block;
+  background: linear-gradient(#a0e9ff 0%, #70c1ff 35%, #3a86ff 100%);
+}
+#ui{
+  position:absolute;
+  left:12px;
+  top:12px;
+  display:flex;
+  gap:8px;
+  align-items:center;
+}
+#message{
+  background:rgba(255,255,255,0.8);
+  padding:6px 10px;
+  border-radius:6px;
+  font-weight:700;
+}
+#restartBtn{
+  padding:6px 10px;
+  border-radius:6px;
+  border:0;
+  background:#06b6d4;
+  color:white;
+  cursor:pointer;
+}
+#restartBtn:hover{opacity:0.9}
+
+/* Layout responsivo: asegurar que el canvas se redimensiona en alta densidad */
+@media (max-width:420px){
+  #gameTitle{font-size:28px}
+}

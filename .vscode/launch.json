@@ -1,0 +1,12 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Abrir index.html en Firefox (file://)",
+            "type": "firefox",
+            "request": "launch",
+            "url": "file:///c:/_PROYECTOS/_TESTS/test10/index.html",
+            "webRoot": "${workspaceFolder}"
+        }
+    ]
+}

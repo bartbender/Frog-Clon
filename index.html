@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="es">
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width,initial-scale=1" />
+	<title>Frog Clone</title>
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&family=Fredoka+One&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+	<header class="site-header">
+		<h1 id="gameTitle">Frog <span>Clon</span></h1>
+	</header>
+
+	<main class="game-area">
+		<canvas id="gameCanvas" tabindex="0"></canvas>
+		<div id="ui">
+			<div id="message"></div>
+			<button id="restartBtn">Reiniciar</button>
+			<button id="muteBtn" aria-pressed="false" title="Silenciar/Activar sonido">🔊</button>
+		</div>
+	</main>
+
+	<script src="manager.js"></script>
+</body>
+</html>
